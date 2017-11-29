@@ -9,8 +9,8 @@ This model is in the early stages of development. This wiki will describe the ca
 **output variables** - temperature, pressure, RH, condensed water mass (binned), number of activated drops, 
                        number of ice crystals (binned), mass of ice (binned) 
 
-**NOTES**: RH seems very sensitive to number of bins  
-           the number of ice crystals is too high
+**NOTES**: RH seems very sensitive to number of bins,  
+           the number of ice crystals is too high,
            nucleation of ice is calculated according to the ns parameterisation for k-feldspar
            
 
