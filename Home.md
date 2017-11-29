@@ -7,7 +7,9 @@ This model is in the early stages of development. This wiki will describe the ca
                    bins, number of aerosol modes   
 
 **output variables** - temperature, pressure, RH, condensed water mass (binned), number of activated drops, 
-                       number of ice crystals (binned), mass of ice (binned) 
+                       number of ice crystals (binned), mass of ice (binned)
+
+**output file** - results of a simulations can be viewed in 'output.pdf'  
 
 **NOTES**: RH seems very sensitive to number of bins,  
            the number of ice crystals is too high,
