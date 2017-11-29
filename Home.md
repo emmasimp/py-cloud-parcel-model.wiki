@@ -2,6 +2,10 @@ Welcome to the py-cloud-parcel-model wiki!
 
 This model is in the early stages of development. This wiki will describe the capabilities of the current version that is available
 
+**requirements** - in order to run the model you will need anaconda3 installed as well as the 'assimulo' package
+                   http://www.jmodelica.org/assimulo
+                   https://conda.io/docs/user-guide/install/download.html
+
 **initialisation**   - temperature, pressure, RH, lognormal aerosol parameters (median diameter, number, sigma - 
                    for each mode), kappa, density and molecular weight for each aerosol mode, number of size  
                    bins, number of aerosol modes   
